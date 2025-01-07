@@ -1,1 +1,1 @@
-Welcome to the dotNetTips.Spargine.8 wiki!
+For more information and documentation of the **Spargine **libraries, go to: **[https://dotnettips.wordpress.com/spargine/](https://dotnettips.wordpress.com/spargine/)**
