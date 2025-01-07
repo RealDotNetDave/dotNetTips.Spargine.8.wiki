@@ -1,1 +1,1 @@
-For more information and documentation of the **Spargine **libraries, go to: **[https://dotnettips.wordpress.com/spargine/](https://dotnettips.wordpress.com/spargine/)**
+For more information and documentation of the **Spargine** libraries, go to: **[https://dotnettips.wordpress.com/spargine/](https://dotnettips.wordpress.com/spargine/)**
